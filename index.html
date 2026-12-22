@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<title>Carte gasoil</title>
+<title>Carte Gasoil</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#123a72">
-<meta name="apple-mobile-web-app-title" content="Carte gasoil">
+<meta name="apple-mobile-web-app-title" content="Carte Gasoil">
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="icon" href="icone-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -35,7 +35,6 @@ h1{font-size:22px;margin:34px 0 8px}ol{margin:0;padding-left:24px}li{margin:0 0 
   var a=document.getElementById('ouvrir');a.href=lien;a.hidden=false;
   // Lancé depuis l'icône : ouvre directement l'application
   if(new URLSearchParams(location.search).has('go')){location.replace(lien);return}
-  // iPhone : l'icône mémorise l'adresse affichée
-  if(ios)history.replaceState(null,'','?go=1');
+  
 })();
 </script></body></html>
